@@ -1,1 +1,3 @@
-This master file first line
+
+addind second line
+and deleteing firstline master tuesday file first line
